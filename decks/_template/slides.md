@@ -31,7 +31,7 @@ layout: two-cols
 - **開發方**：<!-- 開發方 -->
 - **授權**：<!-- 授權類型 -->
 - **定位**：<!-- 官方定位一句話 -->
-- **主要語言**：<!-- 語言 %>
+- **主要語言**：<!-- 語言 -->
 
 </v-clicks>
 
@@ -147,13 +147,13 @@ layout: default
   </div>
   <!-- Secondary：社群文章、教學手冊 → sources/secondary-*.md -->
   <!-- <div class="border border-gray-300 rounded-lg p-4">
-    <div class="text-xs text-gray-400 mb-1"><!-- 作者/來源 --></div>
-    <div class="font-mono text-sm"><!-- URL --></div>
+    <div class="text-xs text-gray-400 mb-1">作者/來源</div>
+    <div class="font-mono text-sm">URL</div>
   </div> -->
   <!-- Analysis tool：gitIngest / DeepWiki 等工具產出 → sources/tool-*.md -->
   <!-- <div class="border border-gray-300 rounded-lg p-4">
-    <div class="text-xs text-gray-400 mb-1"><!-- 工具名稱 --></div>
-    <div class="font-mono text-sm"><!-- 說明 --></div>
+    <div class="text-xs text-gray-400 mb-1">工具名稱</div>
+    <div class="font-mono text-sm">說明</div>
   </div> -->
 </div>
 

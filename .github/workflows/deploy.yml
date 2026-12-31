@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: checkmarx
+    runs-on: { group: OLD_OPO_WEB_RUNNER_GROUP }
     steps:
       - uses: actions/checkout@v4
 
@@ -40,7 +40,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: checkmarx
+    runs-on: { group: OLD_OPO_WEB_RUNNER_GROUP }
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
